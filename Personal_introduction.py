@@ -1,0 +1,5 @@
+name= str(input("What is your name? "))
+age= int(input("How old are you? "))
+college= str(input("What college do you attend? "))
+branch= str(input("What is your branch of study? "))
+print("Hello, my name is", name, "and I am", age, "years old. I attend", college, "and my branch of study is", branch, ".")
